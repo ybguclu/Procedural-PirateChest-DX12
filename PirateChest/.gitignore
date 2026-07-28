@@ -1,0 +1,30 @@
+# Visual Studio Geçici Klasörleri ve Çıktıları
+.vs/
+x64/
+x86/
+Debug/
+Release/
+[Bb]uild/
+out/
+
+# Derleme Artıkları ve Kullanıcı Ayarları
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.sdf
+*.opensdf
+*.ipch
+*.log
+*.tlog
+*.obj
+*.pdb
+*.idb
+*.pch
+*.ilk
+*.exe
+*.dll
+
+# OS Tarafından Üretilen Dosyalar
+.DS_Store
+Thumbs.db
